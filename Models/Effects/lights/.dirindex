@@ -1,0 +1,18 @@
+#Index created on 2025-03-07 15:02:27.022983
+version:1
+path:Aircraft/c172p/Models/Effects/lights
+f:beacon_light.ac:8a23093b69df5df38b08f4e2dbf79b48ae2ea1ee:452
+f:procedural-light-nav-left.eff:83afe907ca02e8fe7ab39b7c1d5177598f6317a9:1748
+f:procedural-light-nav-right.eff:df971492875deffb4932f5586b431fb9ace63b98:1749
+f:procedural-light-nav-tail.eff:ed686a5aeb24434955b24bc72ad9b9543ba6babd:1728
+f:procedural_light.ac:58d91d3edce147fe8f0cb7d7ab1dc0287562669e:1365
+f:procedural_light_beacon.eff:496ca88ba4ddb04c4772dd31fdeafc13b9475adb:1057
+f:procedural_light_beacon.xml:4072163d16fe09ffed805025ea6013f79addf2c1:869
+f:procedural_light_left_strobe.eff:915d577e9d117acc6b74a1fdc7ee534afaf13109:1063
+f:procedural_light_left_strobe.xml:0a3924c050d0d08a16c01d54d04b891e7ccd2e06:874
+f:procedural_light_nav_left.xml:a69b82bca419b53ba9e01a92439bab066c9e0e01:884
+f:procedural_light_nav_right.xml:a1cf79ded0d28cfc600d89d1be053a69d2f7e1fd:885
+f:procedural_light_nav_tail.xml:e583ad9ea98b34faec7d441c9394372f91d01d35:884
+f:procedural_light_right_strobe.eff:a4989917742fccb395b060459710251a9cc5cfb4:1065
+f:procedural_light_right_strobe.xml:bdada9380d23734ef0c32a8db797eb4a4ffae981:875
+f:strobe_light.ac:cb339fb77ebc5ece40d102a23cb18b1fb40df17a:452

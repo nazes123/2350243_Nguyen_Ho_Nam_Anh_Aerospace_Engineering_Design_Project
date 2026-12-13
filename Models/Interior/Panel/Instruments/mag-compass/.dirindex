@@ -1,0 +1,11 @@
+# Index created on 2025-10-30T16:48:56+00:00
+version:1
+path:Aircraft/c172p/Models/Interior/Panel/Instruments/mag-compass
+f:compass-correction-card.png:77b89a91f31dce7b0d73b74fe619119679e16042:315299
+f:mag-compass-fg1000.xml:db946e5afcd898ffc2f4f4a18bcf25f268e70c45:5677
+f:mag-compass-float-fg1000.xml:9dfc8e8afeab36c3df49d98b158c5ace9c001334:5070
+f:mag-compass-float.ac:8f6034494f273ad3ac222750da0bf0cd2a37a0cd:15150
+f:mag-compass-float.xml:48649b48239db336fd397abaf11bfee9674ea968:5425
+f:mag-compass.ac:e3b035d959764a7b2044cf47b70d04deeeae80f9:15116
+f:mag-compass.png:cd92bd17e8c8cf163753a228a87b8d96e413c3e8:55495
+f:mag-compass.xml:76e6d6e49d46de178e26d65f7fd8f6cd97c82009:5672

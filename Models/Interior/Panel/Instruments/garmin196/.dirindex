@@ -1,0 +1,24 @@
+#Index created on 2025-03-07 15:02:27.038558
+version:1
+path:Aircraft/c172p/Models/Interior/Panel/Instruments/garmin196
+f:README:2f60584638a7577d3b52bbf71161a1468521d177:964
+f:cities.xml:c0a14f4fd635ede6a08e5400c2481d4e0fdc684f:2150323
+f:coque.png:4b9253005bcbf6feeb150cb6cc178ff3952a8924:741452
+d:doc:41018faa9a0a7188c464d354339a973257a3a177
+f:garmin196.ac:29a9f8c48cbc54fb175b969f5b2282807cee0efa:222601
+f:garmin196.nas:4cae7ed09ff19563112f568ca4f35241123933a4:166988
+f:garmin196.xml:11aed66a209c200fac007a86c4eed19a4b4b8bc1:271544
+f:garmin196NEW.xml:3041a45dd55f92f78abd60b3ff85d2c1a5235fb5:1212
+f:garmin196_dto_display.xml:db77350da0fc9d9aaa1b30be4d95f299be0beea9:9353
+f:garmin196_map_symbols.ac:4dce2b12f5efcabe62e610cb2b74664b6d26324b:11339
+f:garmin196_map_symbols.xml:98c80758325aaf9ac519cb08914cfb178acdb53e:67784
+f:garmin196_nrst_display.xml:8fd20deed10f081a89de7f59ad9e358e3786b972:9387
+f:garmin196_support1.xml:c35f0cf6c344f84bddf9e650b939a977d62af8a3:2412
+f:gpsmodel-fg1000.ac:64133887dfc6a0e26ce7ea91aef349dfd15f0399:192672
+f:gpsmodel-fg1000.xml:d30ac95ae5ee614a78beb50ee515c8b0d130ac22:932
+f:gpsmodel.ac:1d27cab970c62e1b4e058b80ceab8ec398fe2f3d:192658
+f:gpsmodel.xml:d079bc8cca36877fe82d6df3b12422c212b3cda9:887
+f:screens.png:125bba98c3012cce081810b1f3766e714bd11399:687323
+f:support1.ac:8651e8cc93bfb4d81a75ee25b5aa831d7fc0ff22:55086
+f:support1.png:7b8cb35b680081d580054fad2778e5d2c32b7e2f:3583
+f:symbols.png:fe74d726c348dd5deb00328ae4b534b8fa7dbe8e:6111

@@ -1,0 +1,8 @@
+# Index created on 2025-10-30T16:48:56+00:00
+version:1
+path:Aircraft/c172p/Models/Interior/Panel/Instruments/FuelOilAmps
+f:c172fuel.ac:1d2ce671d57953c5996771c6bb15ca950d97ace0:7937
+f:c172fuel.xml:022a62c6d40e36feef621d3aeaefb3e3d86b54bb:3509
+f:c172oil.ac:1a3e21d136acf1700f1ba89d5e687b05d46ee7f0:7269
+f:c172oil.xml:4bd04560aa5127ad35b23d0976852be39f1a1c13:3496
+f:fuel-oil.png:cb0941e9c40f0e485c6e60c686a768d13d03c6c1:42284

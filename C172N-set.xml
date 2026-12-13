@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+    
+
+    <!-- Place inside <PropertyList> (merge if <input><keyboard> already exists) -->
+    
+    <sim>
+        <description>Cessna 172N Roskam</description>
+        <flight-model archive="y">jsb</flight-model>
+        <aero archive="y">C172N-fdm</aero>
+        <model>
+            <path>Models/C172N.xml</path> 
+            <show-cg-marker type="bool">true</show-cg-marker> <!--Set CG marker-->
+        </model>
+
+        <author>Nguyen Ho Nam Anh and Nguyen Gia Minh (Aerospace Engineering Department - HCMUT)</author>
+        <startup>
+		    <splash-texture>Previews/C172N.jpg</splash-texture>
+	    </startup>
+
+        <previews>
+            <preview>
+                <type>exterior</type>
+                <splash type="bool">true</splash>
+                <path>Previews/C172N.jpg</path>
+            </preview>
+        </previews>
+
+        
+    </sim>
+
+    <!--CG_marker settings-->
+    <input>
+        <keyboard>
+            <key n="107">
+                <name>k</name>
+                <desc>Toggle CG Marker</desc>
+                <binding>
+                    <command>property-toggle</command>
+                    <property>/sim/model/show-cg-marker</property>
+                </binding>
+            </key>
+        </keyboard>
+    </input>
+    <controls>
+        <engines>
+            <engine n="0">
+                <magnetos>3</magnetos>
+            </engine>
+        </engines>
+    </controls>
+    
+</PropertyList>

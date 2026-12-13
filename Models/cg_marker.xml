@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+    <path>cg_marker.ac</path>
+
+    <animation>
+        <type>noshadow</type>
+        <object-name>CG_Marker</object-name>
+    </animation>
+    <animation>
+        <type>select</type>
+        <object-name>CG_Marker</object-name>
+        <condition>
+            <property>/sim/model/show-cg-marker</property>
+        </condition>
+    </animation>
+    <!-- Live X position (Aft +) -->
+    <animation>
+        <type>translate</type>
+        <object-name>CG_Marker</object-name>
+        <property>/fdm/jsbsim/inertia/cg-x-in</property>
+        <factor>0.0254</factor>
+        <axis>
+            <x>1</x>
+            <y>0</y>
+            <z>0</z>
+        </axis>
+    </animation>
+
+    <!-- Live Y position (Right +) -->
+    <animation>
+        <type>translate</type>
+        <object-name>CG_Marker</object-name>
+        <property>/fdm/jsbsim/inertia/cg-y-in</property>
+        <factor>0.0254</factor> <!--Inch to Meter-->
+        <axis>
+            <x>0</x>
+            <y>1</y>
+            <z>0</z>
+        </axis>
+    </animation>
+
+    <!-- Live Z position (Up +) -->
+    <animation>
+        <type>translate</type>
+        <object-name>CG_Marker</object-name>
+        <property>/fdm/jsbsim/inertia/cg-z-in</property>
+        <factor>0.0254</factor><!--Inch to Meter-->
+        <axis>
+            <x>0</x>
+            <y>0</y>
+            <z>1</z>
+        </axis>
+    </animation>
+</PropertyList>

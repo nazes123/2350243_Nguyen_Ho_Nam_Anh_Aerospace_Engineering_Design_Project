@@ -1,0 +1,11 @@
+# Index created on 2025-10-30T16:48:56+00:00
+version:1
+path:Aircraft/c172p/Models/Effects/skis
+f:c172p-skis.ac:979aa75d2b0cf3f86ff5a6257f833988eef7576a:393922
+f:effectsMetal.eff:64be52d6a4bace924922bfd8d20102f6276da9d2:4904
+f:left_gear.xml:94725400cbfce735fd77428dbb0e624fff82b1b6:4809
+f:nose_gear.xml:a01035eb8dd1ec643cd1c0734fd6fc6adcbb7271:4748
+f:reflectionMap2.png:87cd7dbdb35daba49dd664c531c5d2da131f08d1:19445
+f:right_gear.xml:9b49204ff8196bbcfa4966e0117b55f459eb3392:4806
+f:skis.xml:d5cc914b0fb78e8e269bfcd6be6b9d968e6c71ce:4908
+f:spark.png:352f724b35faed85614c363f6b73303e3017ef96:155700

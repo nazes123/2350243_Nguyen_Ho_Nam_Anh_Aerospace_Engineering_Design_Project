@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+    <logging>
+        <!-- Longitudinal -->
+        <log n="0">
+            <filename>C:/Users/ADM/AppData/Roaming/flightgear.org/Export/C172N_Longitudinal_Stability.csv</filename>
+            <enabled type="bool">false</enabled>
+            <interval-ms>500</interval-ms>
+            <delimiter>,</delimiter>
+
+            
+            <entry n="0">
+                <enabled type="bool">true</enabled>
+                <title>Altitude</title>
+                <property>/position/altitude-ft</property>
+            </entry>
+            <entry n="1">
+                <enabled type="bool">true</enabled>
+                <title>Airspeed kts</title>
+                <property>/velocities/airspeed-kt</property>
+            </entry>
+            <entry n="2">
+                <enabled type="bool">true</enabled>
+                <title>Qbar_psf</title>
+                <property>/fdm/jsbsim/aero/qbar-psf</property>
+            </entry>
+         
+            <entry n="3">
+                <enabled type="bool">true</enabled>
+                <title>Alpha_deg</title>
+                <property>/fdm/jsbsim/aero/alpha-deg</property>
+            </entry>
+            <entry n="4">
+                <enabled type="bool">true</enabled>
+                <title>Pitch_deg</title>
+                <property>/orientation/pitch-deg</property>
+            </entry>
+            <entry n="5">
+                <enabled type="bool">true</enabled>
+                <title>Elevator_rad</title>
+                <property>/fdm/jsbsim/fcs/elevator-pos-rad</property>
+            </entry>
+            <entry n="6">
+                <enabled type="bool">true</enabled>
+                <title>Lift_due_to_alpha_lbf</title>
+                <property>/fdm/jsbsim/aero/coefficient/CLwbh</property>
+            </entry>
+            <entry n="7">
+                <enabled type="bool">true</enabled>
+                <title>Pitch_moment_due_to_alpha_lbf_ft</title>
+                <property>/fdm/jsbsim/aero/coefficient/Cmalpha</property>
+            </entry>
+            <entry n="8">
+                <enabled type="bool">true</enabled>
+                <title>Pitch_moment_due_to_elevator_lbf_ft</title>
+                <property>/fdm/jsbsim/aero/coefficient/Cmde</property>
+            </entry>
+             <entry n="9">
+                <enabled type="bool">true</enabled>
+                <title>Drag_due_to_alpha_lbf</title>
+                <property>/fdm/jsbsim/aero/coefficient/CDwbh</property>
+            </entry>
+        </log>
+
+        <!-- Lateral directional -->
+        <log n="1">
+            <filename>C:/Users/ADM/AppData/Roaming/flightgear.org/Export/C172N_Lateral_Directional.csv</filename>
+            <enabled type="bool">false</enabled>
+            <interval-ms>50</interval-ms>
+            <delimiter>,</delimiter>
+
+            <entry n="0">
+                <enabled type="bool">true</enabled>
+                <title>Altitude</title>
+                <property>/position/altitude-ft</property>
+            </entry>
+            <entry n="1">
+                <enabled type="bool">true</enabled>
+                <title>Airspeed kts</title>
+                <property>/velocities/airspeed-kt</property>
+            </entry>
+            <entry n="2">
+                <enabled type="bool">true</enabled>
+                <title>Qbar_psf</title>
+                <property>/fdm/jsbsim/aero/qbar-psf</property>
+            </entry>
+            
+            <entry n="3">
+                <enabled type="bool">true</enabled>
+                <title>Beta_deg</title>
+                <property>/fdm/jsbsim/aero/beta-deg</property>
+            </entry>
+            <entry n="4">
+                <enabled type="bool">true</enabled>
+                <title>Roll_Bank_deg</title>
+                <property>/orientation/roll-deg</property>
+            </entry>
+            <entry n="5">
+                <enabled type="bool">true</enabled>
+                <title>Aileron_rad</title>
+                <property>/fdm/jsbsim/fcs/left-aileron-pos-rad</property>
+            </entry>
+            <entry n="6">
+                <enabled type="bool">true</enabled>
+                <title>Rudder_rad</title>
+                <property>/fdm/jsbsim/fcs/rudder-pos-rad</property>
+            </entry>
+            <entry n="7">
+                <enabled type="bool">true</enabled>
+                <title>Roll_moment_due_to_beta_lbf_ft</title>
+                <property>/fdm/jsbsim/aero/coefficient/Clb</property>
+            </entry>
+            <entry n="8">
+                <enabled type="bool">true</enabled>
+                <title>Yaw_moment_due_to_beta_lbf_ft</title>
+                <property>/fdm/jsbsim/aero/coefficient/Cnb</property>
+            </entry>
+            <entry n="9">
+                <enabled type="bool">true</enabled>
+                <title>Yaw_moment_due_to_rudder_lbf_ft</title>
+                <property>/fdm/jsbsim/aero/coefficient/Cndr</property>
+            </entry>
+        </log>
+
+        <log n="2">
+            <filename>C:/Users/ADM/AppData/Roaming/flightgear.org/Export/C172N_derivatives_extraction.csv</filename>
+            <enabled type="bool">false</enabled>
+            <interval-ms>500</interval-ms>
+            <delimiter>,</delimiter>
+
+            <!-- Block 1: Matches Inputs_Flight_State -->
+            <entry><enabled>true</enabled><title>Altitude</title><property>/position/altitude-ft</property></entry>
+            <entry><enabled>true</enabled><title>qbar_psf</title><property>/fdm/jsbsim/aero/qbar-psf</property></entry>
+            <entry><enabled>true</enabled><title>qbar_ind_psf</title><property>/fdm/jsbsim/aero/function/qbar-induced-psf</property></entry>
+            <entry><enabled>true</enabled><title>rho_slugs_ft3</title><property>/fdm/jsbsim/atmosphere/rho-slugs_ft3</property></entry>
+            <entry><enabled>true</enabled><title>vt_fps</title><property>/fdm/jsbsim/velocities/vt-fps</property></entry>
+            <entry><enabled>true</enabled><title>kCLge</title><property>/fdm/jsbsim/aero/function/kCLge</property></entry>
+            <entry><enabled>true</enabled><title>kCDge</title><property>/fdm/jsbsim/aero/function/kCDge</property></entry>
+            <entry><enabled>true</enabled><title>alpha_rad</title><property>/fdm/jsbsim/aero/alpha-rad</property></entry>
+            <entry><enabled>true</enabled><title>beta_rad</title><property>/fdm/jsbsim/aero/beta-rad</property></entry>
+            <entry><enabled>true</enabled><title>elevator_rad</title><property>/fdm/jsbsim/fcs/elevator-pos-rad</property></entry>
+            <entry><enabled>true</enabled><title>aileron_avg_rad</title><property>/fdm/jsbsim/fcs/aileron-pos-rad-avgd</property></entry>
+            <entry><enabled>true</enabled><title>left_aileron_rad</title><property>/fdm/jsbsim/fcs/left-aileron-pos-rad</property></entry>
+            <entry><enabled>true</enabled><title>rudder_rad</title><property>/fdm/jsbsim/fcs/rudder-pos-rad</property></entry>
+            <entry><enabled>true</enabled><title>flap_deg</title><property>/fdm/jsbsim/fcs/flap-pos-deg</property></entry>
+            <entry><enabled>true</enabled><title>alphadot_rad_s</title><property>/fdm/jsbsim/aero/alphadot-rad_sec</property></entry>
+            <entry><enabled>true</enabled><title>q_aero_rad_s</title><property>/fdm/jsbsim/velocities/q-aero-rad_sec</property></entry>
+            <entry><enabled>true</enabled><title>p_aero_rad_s</title><property>/fdm/jsbsim/velocities/p-aero-rad_sec</property></entry>
+            <entry><enabled>true</enabled><title>r_aero_rad_s</title><property>/fdm/jsbsim/velocities/r-aero-rad_sec</property></entry>
+
+            <!-- Block 2: Matches FG_Derivative_Extraction -->
+            <entry><enabled>true</enabled><title>CDwbh</title><property>/fdm/jsbsim/aero/coefficient/CDwbh</property></entry>
+            <entry><enabled>true</enabled><title>CDDe</title><property>/fdm/jsbsim/aero/coefficient/CDDe</property></entry>
+            <entry><enabled>true</enabled><title>CDbeta</title><property>/fdm/jsbsim/aero/coefficient/CDbeta</property></entry>
+            <entry><enabled>true</enabled><title>CLwbh</title><property>/fdm/jsbsim/aero/coefficient/CLwbh</property></entry>
+            <entry><enabled>true</enabled><title>CLDf</title><property>/fdm/jsbsim/aero/coefficient/CLDf</property></entry>
+            <entry><enabled>true</enabled><title>CLDe</title><property>/fdm/jsbsim/aero/coefficient/CLDe</property></entry>
+            <entry><enabled>true</enabled><title>CLadot</title><property>/fdm/jsbsim/aero/coefficient/CLadot</property></entry>
+            <entry><enabled>true</enabled><title>CLq</title><property>/fdm/jsbsim/aero/coefficient/CLq</property></entry>
+            <entry><enabled>true</enabled><title>Cmo</title><property>/fdm/jsbsim/aero/coefficient/Cmo</property></entry>
+            <entry><enabled>true</enabled><title>Cmalpha</title><property>/fdm/jsbsim/aero/coefficient/Cmalpha</property></entry>
+            <entry><enabled>true</enabled><title>Cmq</title><property>/fdm/jsbsim/aero/coefficient/Cmq</property></entry>
+            <entry><enabled>true</enabled><title>Cmadot</title><property>/fdm/jsbsim/aero/coefficient/Cmadot</property></entry>
+            <entry><enabled>true</enabled><title>Cmde</title><property>/fdm/jsbsim/aero/coefficient/Cmde</property></entry>
+            <entry><enabled>true</enabled><title>Cmdf</title><property>/fdm/jsbsim/aero/coefficient/Cmdf</property></entry>
+            <entry><enabled>true</enabled><title>Clb</title><property>/fdm/jsbsim/aero/coefficient/Clb</property></entry>
+            <entry><enabled>true</enabled><title>Clp</title><property>/fdm/jsbsim/aero/coefficient/Clp</property></entry>
+            <entry><enabled>true</enabled><title>Clr</title><property>/fdm/jsbsim/aero/coefficient/Clr</property></entry>
+            <entry><enabled>true</enabled><title>ClDa</title><property>/fdm/jsbsim/aero/coefficient/ClDa</property></entry>
+            <entry><enabled>true</enabled><title>Cldr</title><property>/fdm/jsbsim/aero/coefficient/Cldr</property></entry>
+            <entry><enabled>true</enabled><title>Cnb</title><property>/fdm/jsbsim/aero/coefficient/Cnb</property></entry>
+            <entry><enabled>true</enabled><title>Cnp</title><property>/fdm/jsbsim/aero/coefficient/Cnp</property></entry>
+            <entry><enabled>true</enabled><title>Cnr</title><property>/fdm/jsbsim/aero/coefficient/Cnr</property></entry>
+            <entry><enabled>true</enabled><title>Cnda</title><property>/fdm/jsbsim/aero/coefficient/Cnda</property></entry>
+            <entry><enabled>true</enabled><title>Cndr</title><property>/fdm/jsbsim/aero/coefficient/Cndr</property></entry>
+
+            <!-- Block 3: Optional Side Force & Trim Check -->
+            <entry><enabled>true</enabled><title>CY_beta</title><property>/fdm/jsbsim/aero/force/CY_beta</property></entry>
+            <entry><enabled>true</enabled><title>CY_rudder</title><property>/fdm/jsbsim/aero/force/CY_rudder</property></entry>
+            <entry><enabled>true</enabled><title>CY_p</title><property>/fdm/jsbsim/aero/force/CY_p</property></entry>
+            <entry><enabled>true</enabled><title>CY_r</title><property>/fdm/jsbsim/aero/force/CY_r</property></entry>
+            <entry><enabled>true</enabled><title>weight_lbs</title><property>/fdm/jsbsim/inertia/weight-lbs</property></entry>
+            <entry><enabled>true</enabled><title>cg_x_in</title><property>/fdm/jsbsim/inertia/cg-x-in</property></entry>
+            <entry><enabled>true</enabled><title>cg_z_in</title><property>/fdm/jsbsim/inertia/cg-z-in</property></entry>
+        </log>
+        <log n="3">
+            <filename>C:/Users/ADM/AppData/Roaming/flightgear.org/Export/C172N_forbes_validation.csv</filename>
+            <enabled type="bool">true</enabled>
+            <interval-ms>100</interval-ms>
+            <delimiter>,</delimiter>
+
+            <entry><enabled>true</enabled><title>mark_test</title><property>/sim/model/show-cg-marker</property></entry>
+            <entry><enabled>true</enabled><title>sim_time_s</title><property>/sim/time/elapsed-sec</property></entry>
+            <entry><enabled>true</enabled><title>ias_kt</title><property>/velocities/airspeed-kt</property></entry>
+            <entry><enabled>true</enabled><title>tas_kt</title><property>/fdm/jsbsim/velocities/vt-fps</property></entry>
+            <entry><enabled>true</enabled><title>alt_ft</title><property>/instrumentation/altimeter/pressure-alt-ft</property></entry>
+            <entry><enabled>true</enabled><title>pitch_deg</title><property>/orientation/pitch-deg</property></entry>
+            <entry><enabled>true</enabled><title>roll_deg</title><property>/orientation/roll-deg</property></entry>
+            <entry><enabled>true</enabled><title>sideslip_deg</title><property>/fdm/jsbsim/aero/beta-deg</property></entry>
+            <entry><enabled>true</enabled><title>elev_deg</title><property>/fdm/jsbsim/fcs/elevator-pos-deg</property></entry>
+            <entry><enabled>true</enabled><title>ail_norm</title><property>/controls/flight/aileron</property></entry>
+            <entry><enabled>true</enabled><title>rud_norm</title><property>/controls/flight/rudder</property></entry>
+            <entry><enabled>true</enabled><title>nz_g</title><property>/accelerations/pilot-g</property></entry>
+            <entry><enabled>true</enabled><title>weight_lbs</title><property>/fdm/jsbsim/inertia/weight-lbs</property></entry>
+            <entry><enabled>true</enabled><title>cg_x_in</title><property>/fdm/jsbsim/inertia/cg-x-in</property></entry>
+        </log>
+    </logging>
+</PropertyList>

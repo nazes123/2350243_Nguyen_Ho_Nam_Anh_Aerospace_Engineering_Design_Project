@@ -1,0 +1,211 @@
+<?xml version="1.0"?>
+
+<PropertyList>
+<!-- 3D model -->
+    <path>C172N.ac</path>
+
+    <offsets>
+        <pitch-deg>-5</pitch-deg>
+        <z-m>0</z-m>
+        <y-m>0</y-m>
+        <x-m>0</x-m>
+    </offsets>
+    <model>
+        <name>CG_Visualizer</name>
+        <path>cg_marker.xml</path>
+        <offsets>
+            <!-- Enter NEGATIVE of your VRP coordinates in meters (0 if VRP is 0,0,0) -->
+            <x-m> -0.8636 </x-m> 
+            <y-m> 0 </y-m>
+            <z-m> -0.90805 </z-m>
+            <pitch-deg>5</pitch-deg>
+            
+        </offsets>
+    </model>
+
+<!-- Animation -->
+    <params>
+        <controls>
+            <throttle>controls/engines/current-engine/throttle</throttle>
+        </controls>
+    </params>
+
+<!-- Propeller -->
+
+   
+        
+    <animation>
+        <type>spin</type>
+        <object-name>propeller</object-name>
+        <property>/engines/engine/rpm</property>
+        <factor>-1</factor>
+        <center>
+            <x-m>0</x-m>
+            <y-m>0</y-m>
+            <z-m>0</z-m>
+        </center>
+        <axis>
+            <x>1.0</x>
+            <y>0.0</y>
+            <z>0.0</z>
+        </axis>
+    </animation>
+   
+
+   <animation>
+        <!--Rotate Left Aileron-->
+        <type>rotate</type>
+        <object-name>aileron_left</object-name>
+        <property>surface-positions/left-aileron-pos-norm</property>
+    
+        <interpolation>
+            <entry>
+                <ind>-1.0</ind>
+                <dep>-15</dep>
+            </entry>
+            <entry>
+                <ind>0.0</ind>
+                <dep>0</dep>
+            </entry>
+            <entry>
+                <ind>1.0</ind>
+                <dep>20</dep>
+            </entry>
+        </interpolation>
+        <axis> <!--Last edit: 11/6-->
+            <x1-m>1.0376</x1-m>
+            <y1-m>-5.2635</y1-m>
+            <z1-m>0.58433</z1-m>
+
+            <x2-m>1.0365</x2-m>
+            <y2-m>-2.7262</y2-m>
+            <z2-m>0.63816</z2-m>
+        </axis>
+    </animation>
+
+    <!--Flaps-->
+    <animation>
+        <type>rotate</type>
+        <object-name>flap_left</object-name>
+        <object-name>flap_right</object-name>        
+        <property>surface-positions/flap-pos-norm</property>
+        <factor>30</factor>
+        <center>
+            <x-m>1.152</x-m>
+            <y-m>-0.53</y-m>
+            <z-m>0.32</z-m>
+        </center>
+        <axis>
+            <x>0.0</x>
+            <y>1.0</y>
+            <z>0.0</z>
+        </axis>
+    </animation>
+
+    <!-- Rotate Right Aileron (6/11) -->
+    <animation>
+        <type>rotate</type>
+        <object-name>aileron_right</object-name>
+        <property>surface-positions/right-aileron-pos-norm</property>
+
+        <interpolation>
+            <entry>
+                <ind>-1.0</ind>
+                <dep>20</dep>
+            </entry>
+            <entry>
+                <ind>0.0</ind>
+                <dep>0</dep>
+            </entry>
+            <entry>
+                <ind>1.0</ind>
+                <dep>-15</dep>
+            </entry>
+        </interpolation>
+        <axis>
+            
+            <x1-m>1.0365</x1-m>
+            <y1-m>5.2635</y1-m>
+            <z1-m>0.58463</z1-m>
+            <x2-m>1.0365</x2-m>
+            <y2-m>2.7262</y2-m>
+            <z2-m>0.63816</z2-m>
+        </axis>
+    </animation>
+    <!--Rotate left elevator-->
+    <animation>
+        <type>rotate</type>
+        <object-name>elevator_left</object-name>
+        <property>surface-positions/elevator-pos-norm</property>
+        <interpolation>
+            <entry>
+                <ind>-1.0</ind>
+                <dep>28</dep>
+            </entry>
+            <entry>
+                <ind>0</ind>
+                <dep>0</dep>
+            </entry>
+            <entry>
+                <ind>1.0</ind>
+                <dep>-23</dep>
+            </entry>
+        </interpolation>
+        <axis>
+            <x1-m>5.0853</x1-m>
+            <y1-m>-0.39985</y1-m>
+            <z1-m>0.01966</z1-m>
+            <x2-m>5.0839</x2-m>
+            <y2-m>-1.3995</y2-m>
+            <z2-m>0.00823</z2-m>
+        </axis>
+    </animation>
+
+    <!--Rotate right elevator (6/11)-->
+    <animation>
+        <type>rotate</type>
+        <object-name>elevator_right</object-name>
+        <object-name>elevatortrim</object-name>
+        <property>surface-positions/elevator-pos-norm</property>
+        <interpolation>
+            <entry>
+                <ind>-1.0</ind>
+                <dep>28</dep>
+            </entry>
+            <entry>
+                <ind>0</ind>
+                <dep>0</dep>
+            </entry>
+            <entry>
+                <ind>1.0</ind>
+                <dep>-23</dep>
+            </entry>
+        </interpolation>
+        <axis>
+            <x1-m>5.0839</x1-m>
+            <y1-m>1.3995</y1-m>
+            <z1-m>0.00823</z1-m>
+
+            <x2-m>5.0853</x2-m>
+            <y2-m>0.39985</y2-m>
+            <z2-m>0.01966</z2-m>
+        </axis>
+    </animation>
+
+    <!--Rotate Rudder (6/11)-->
+    <animation>
+        <type>rotate</type>
+        <object-name>rudder</object-name>
+        <property>surface-positions/rudder-pos-norm</property>
+        <factor>13</factor>
+        <axis>
+            <x2-m>5.7495</x2-m>
+            <y2-m>0</y2-m>
+            <z2-m>1.237</z2-m>
+            
+            <x1-m>5.1363</x1-m>
+            <y1-m>0</y1-m>
+            <z1-m>0.08655</z1-m>   
+        </axis>
+    </animation>
+</PropertyList>

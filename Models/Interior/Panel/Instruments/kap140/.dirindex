@@ -1,0 +1,13 @@
+# Index created on 2025-10-30T16:48:56+00:00
+version:1
+path:Aircraft/c172p/Models/Interior/Panel/Instruments/kap140
+f:kap140-autopilot.xml:4012a7edc5d1eec04729ebf81e1b31dceeb93656:22175
+f:kap140-config.xml:8d0725f1909368168197903daa270c1c43b50ca8:3115
+f:kap140-fg1000.ac:019aca18a62c026f4af9afc48b791bf21cf273ac:215660
+f:kap140-fg1000.xml:73d76853ec6c82aa273fae4e8fbf7293c41da27e:87857
+f:kap140-proprules.xml:8f5b7fcac9b95984abd819373d53a83a0d856a54:104975
+f:kap140.ac:70469b0bddd01632145e8f37110dca06857b5de8:216981
+f:kap140.png:52c5679407a7eac643bb65f3a2f5f2b087e0b791:300055
+f:kap140.xml:e8ae0f6a0352a89d18b3db5a0a21c9afb93cbc27:87823
+f:nav-selector-config.xml:6507363ede8fef7d5549aea1b9e9cdd92e9e1485:4498
+f:nav-selector.xml:284be90d0ba35ef7c85036d8261014668bee225c:21137
